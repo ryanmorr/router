@@ -2,7 +2,6 @@
 
 [![Version Badge][version-image]][project-url]
 [![License][license-image]][license-url]
-[![Build Status][build-image]][build-url]
 
 > A minimalist universal router for web applications
 
@@ -71,7 +70,5 @@ This project is dedicated to the public domain as described by the [Unlicense](h
 
 [project-url]: https://github.com/ryanmorr/router
 [version-image]: https://img.shields.io/github/package-json/v/ryanmorr/router?color=blue&style=flat-square
-[build-url]: https://github.com/ryanmorr/router/actions
-[build-image]: https://img.shields.io/github/actions/workflow/status/ryanmorr/router/node.js.yml?style=flat-square
 [license-image]: https://img.shields.io/github/license/ryanmorr/router?color=blue&style=flat-square
 [license-url]: UNLICENSE
